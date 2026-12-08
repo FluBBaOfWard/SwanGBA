@@ -1,4 +1,4 @@
-# SwanGBA V0.7.7
+# SwanGBA V0.7.8
 
 <img align="right" width="220" src="./logo.png" alt="The WonderSwan logo"/>
 

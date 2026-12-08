@@ -76,6 +76,7 @@ ROM_Space:
 //	.incbin "wsroms/WSHWTest.wsc"
 //	.incbin "wsroms/XI Little (Japan).wsc"
 //	.incbin "wsroms/Test suite/color/dma/sound_dma.wsc"
+//	.incbin "wsroms/Test suite/mono/rtc/mapper.ws"
 ROM_SpaceEnd:
 WS_BIOS_INTERNAL:
 	.incbin "wsroms/boot.rom"

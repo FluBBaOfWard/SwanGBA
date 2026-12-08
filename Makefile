@@ -35,8 +35,8 @@ SOURCES		:=	source \
 				source/WSEEPROM
 DATA		:=	data
 INCLUDES	:=	include
-GRAPHICS	:=	graphics \
-				source/Shared/graphics
+GRAPHICS	:=	source/Shared/graphics \
+				graphics
 
 #---------------------------------------------------------------------------------
 # options for code generation

@@ -16,7 +16,7 @@
 #include "ARMV30MZ/Version.h"
 #include "Sphinx/Version.h"
 
-#define EMUVERSION "V0.7.7 2026-08-12"
+#define EMUVERSION "V0.7.8 2026-12-08"
 
 void hacksInit(void);
 
